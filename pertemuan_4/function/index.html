@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="hello"></p>
+    <p id="perkalian"></p>
+<script>
+function sayHello(name) {
+    return "Hello, " + name + "!";
+}
+
+function perkalian(a, b) {
+    return a * b;
+}
+
+document.getElementById("perkalian").innerHTML = "Hasil perkalian: " + perkalian(5,6);
+
+document.getElementById("hello").innerHTML = sayHello("agus prawoto");
+
+</script>
+</body>
+</html>
